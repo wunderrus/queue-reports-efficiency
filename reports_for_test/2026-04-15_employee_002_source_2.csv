@@ -1,0 +1,11 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_002,Петров П.П.,source_2,op_10e0e2c2b5d0,Переоформление,102,53
+2026-04-15,employee_002,Петров П.П.,source_2,op_a173c2fcf9c4,Переоформление,215,74
+2026-04-15,employee_002,Петров П.П.,source_2,op_f6a987ee30c7,Открытие счета,198,116
+2026-04-15,employee_002,Петров П.П.,source_2,op_ab7e238c9cba,Переоформление,236,45
+2026-04-15,employee_002,Петров П.П.,source_2,op_a20dbc65e3d5,Переоформление,139,71
+2026-04-15,employee_002,Петров П.П.,source_2,op_125ffa198a53,Переоформление,226,67
+2026-04-15,employee_002,Петров П.П.,source_2,op_f8ab7e390dab,Платеж,192,77
+2026-04-15,employee_002,Петров П.П.,source_2,op_a07a004e3f1f,Открытие счета,123,48
+2026-04-15,employee_002,Петров П.П.,source_2,op_9d620ed72288,Открытие счета,146,22
+2026-04-15,employee_002,Петров П.П.,source_2,op_752d69c60fbb,Переоформление,201,49

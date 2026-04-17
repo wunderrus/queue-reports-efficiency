@@ -1,0 +1,8 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_001,Иванов И.И.,source_3,op_acd89b556e1e,Договор,771,109
+2026-04-15,employee_001,Иванов И.И.,source_3,op_5a3280547511,Проблемный клиент,251,71
+2026-04-15,employee_001,Иванов И.И.,source_3,op_c064150f8ce5,Проблемный клиент,413,257
+2026-04-15,employee_001,Иванов И.И.,source_3,op_84c4afa092fb,Договор,261,278
+2026-04-15,employee_001,Иванов И.И.,source_3,op_63cf1a8e5af8,Идентификация,283,157
+2026-04-15,employee_001,Иванов И.И.,source_3,op_2171dd5aac04,Договор,644,222
+2026-04-15,employee_001,Иванов И.И.,source_3,op_bef465926dd4,Договор,346,154

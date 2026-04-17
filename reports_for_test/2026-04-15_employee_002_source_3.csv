@@ -1,0 +1,8 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_002,Петров П.П.,source_3,op_3c0de96b4ca7,Идентификация,187,78
+2026-04-15,employee_002,Петров П.П.,source_3,op_483d9b54076d,Проблемный клиент,826,75
+2026-04-15,employee_002,Петров П.П.,source_3,op_d572f8292f3c,Идентификация,249,291
+2026-04-15,employee_002,Петров П.П.,source_3,op_ea84310d1f9e,Идентификация,518,78
+2026-04-15,employee_002,Петров П.П.,source_3,op_b5ccf36059bd,Проблемный клиент,423,131
+2026-04-15,employee_002,Петров П.П.,source_3,op_36f6ed9e24a0,Проблемный клиент,677,114
+2026-04-15,employee_002,Петров П.П.,source_3,op_d010586f07c6,Проблемный клиент,315,245

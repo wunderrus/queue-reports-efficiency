@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_002,Петров П.П.,source_1,op_501d9bebb087,Выдача карты,22,22

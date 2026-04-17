@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_004,Смирнов А.В.,source_1,op_1cf782543651,Выдача талона,83,32

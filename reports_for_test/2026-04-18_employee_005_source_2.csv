@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_005,Кузнецов Д.М.,source_2,op_ccbadb1b79d2,Переоформление,184,117

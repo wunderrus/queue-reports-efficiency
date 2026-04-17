@@ -1,0 +1,10 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_001,Иванов И.И.,source_1,op_7eca6d75f29d,Выдача талона,55,20
+2026-04-15,employee_001,Иванов И.И.,source_1,op_431e90dad1a4,Выдача талона,37,11
+2026-04-15,employee_001,Иванов И.И.,source_1,op_f517b41b7d9f,Выдача карты,89,10
+2026-04-15,employee_001,Иванов И.И.,source_1,op_37767a7ac7d3,Выдача карты,74,7
+2026-04-15,employee_001,Иванов И.И.,source_1,op_b068c97920c0,Выдача талона,31,18
+2026-04-15,employee_001,Иванов И.И.,source_1,op_9f0914b6abaa,Выдача талона,84,6
+2026-04-15,employee_001,Иванов И.И.,source_1,op_74a8bfb884c8,Выдача карты,45,39
+2026-04-15,employee_001,Иванов И.И.,source_1,op_b66a317689c5,Справка,48,33
+2026-04-15,employee_001,Иванов И.И.,source_1,op_c1d8c2534068,Выдача карты,55,5

@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_003,Сидоров С.С.,source_1,op_52af06672163,Выдача карты,89,20

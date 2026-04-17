@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_005,Кузнецов Д.М.,source_1,op_86a67c86f83d,Выдача карты,49,36

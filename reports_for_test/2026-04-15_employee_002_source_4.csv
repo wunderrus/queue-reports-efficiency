@@ -1,0 +1,11 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_002,Петров П.П.,source_4,op_440f006f2e38,Платеж,238,331
+2026-04-15,employee_002,Петров П.П.,source_4,op_ef6e43606309,Выдача карты,360,
+2026-04-15,employee_002,Петров П.П.,source_4,op_a285ea410976,выдача карты,127,46
+2026-04-15,employee_002,Петров П.П.,source_4,op_6aeea96bce40,выдача карты,311,
+2026-04-15,employee_002,Петров П.П.,source_4,op_29cac4f442cd,Выдача карты,151,54
+2026-04-15,employee_002,Петров П.П.,source_4,op_9695cbe000ab,Платеж,229,116
+2026-04-15,employee_002,Петров П.П.,source_4,op_6a477e1ad095,Справка,181,359
+2026-04-15,employee_002,Петров П.П.,source_4,op_a285ea410976,идентификация,301,20
+2026-04-15,employee_002,Петров П.П.,source_4,op_73cba67ff16f,выдача карты,150,145
+2026-04-15,employee_002,Петров П.П.,source_4,op_337f936dc46f,Выдача карты,328,66

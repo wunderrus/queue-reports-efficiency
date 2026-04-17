@@ -1,0 +1,9 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_001,Иванов И.И.,source_2,op_f64132d74c03,Переоформление,168,63
+2026-04-15,employee_001,Иванов И.И.,source_2,op_f46c6bc38d4f,Платеж,99,47
+2026-04-15,employee_001,Иванов И.И.,source_2,op_ad0973e8f952,Платеж,86,31
+2026-04-15,employee_001,Иванов И.И.,source_2,op_25d5c1f03e4c,Платеж,84,65
+2026-04-15,employee_001,Иванов И.И.,source_2,op_9acc1becf9c4,Платеж,214,53
+2026-04-15,employee_001,Иванов И.И.,source_2,op_7af1cd995911,Открытие счета,177,88
+2026-04-15,employee_001,Иванов И.И.,source_2,op_67f394989462,Открытие счета,156,30
+2026-04-15,employee_001,Иванов И.И.,source_2,op_80c1d77ade64,Переоформление,135,100

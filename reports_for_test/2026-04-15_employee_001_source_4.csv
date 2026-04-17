@@ -1,0 +1,9 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_001,Иванов И.И.,source_4,op_f9c5c0572c9c,платеж,66,186
+2026-04-15,employee_001,Иванов И.И.,source_4,op_9220f34fa876,Идентификация,357,83
+2026-04-15,employee_001,Иванов И.И.,source_4,op_00cb6512658d,Платеж,191,366
+2026-04-15,employee_001,Иванов И.И.,source_4,op_797e56296a2e,идентификация,359,63
+2026-04-15,employee_001,Иванов И.И.,source_4,op_5cba1b506bdf,Справка,234,35
+2026-04-15,employee_001,Иванов И.И.,source_4,op_ffe314bd0cde,Выдача карты,108,108
+2026-04-15,employee_001,Иванов И.И.,source_4,op_c216e9ac6fac,Справка,313,250
+2026-04-15,employee_001,Иванов И.И.,source_4,op_90090ae45211,Идентификация,204,

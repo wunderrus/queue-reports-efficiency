@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_004,Смирнов А.В.,source_4,op_a23695c186fa,Выдача карты,32,344

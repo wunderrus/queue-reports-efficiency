@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_001,Иванов И.И.,source_3,op_8f06fc29b049,Идентификация,778,268

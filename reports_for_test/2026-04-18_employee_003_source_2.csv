@@ -1,0 +1,2 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-18,employee_003,Сидоров С.С.,source_2,op_9afdb142dcb0,Платеж,97,22

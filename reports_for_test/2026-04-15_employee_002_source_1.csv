@@ -1,0 +1,13 @@
+﻿date,employee_id,employee_name,source,operation_id,operation_type,service_time_sec,processing_time_sec
+2026-04-15,employee_002,Петров П.П.,source_1,op_e74dcab21578,Выдача талона,78,5
+2026-04-15,employee_002,Петров П.П.,source_1,op_879696469316,Выдача карты,53,37
+2026-04-15,employee_002,Петров П.П.,source_1,op_f85617d70648,Выдача талона,84,11
+2026-04-15,employee_002,Петров П.П.,source_1,op_c434f62279ac,Выдача карты,58,37
+2026-04-15,employee_002,Петров П.П.,source_1,op_2513dca1c0a9,Выдача карты,45,14
+2026-04-15,employee_002,Петров П.П.,source_1,op_61a621335f51,Справка,40,39
+2026-04-15,employee_002,Петров П.П.,source_1,op_9a4587becf11,Выдача карты,20,25
+2026-04-15,employee_002,Петров П.П.,source_1,op_bf0fa31f9aaa,Справка,22,12
+2026-04-15,employee_002,Петров П.П.,source_1,op_5da004062437,Справка,59,20
+2026-04-15,employee_002,Петров П.П.,source_1,op_67c4087cc653,Выдача талона,50,10
+2026-04-15,employee_002,Петров П.П.,source_1,op_e626e9aed43e,Выдача талона,82,9
+2026-04-15,employee_002,Петров П.П.,source_1,op_fcfe5a6a9493,Выдача карты,36,13
